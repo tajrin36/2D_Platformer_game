@@ -1,0 +1,11 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+.import/
+.export/
+.export-*/*
+godot/editor_data/
+godot/tmp/
+*.import
+*.tmp
+
